@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-21T08:24:00+00:00",
+  "btc_regime": {
+    "uncertainty_score": 50,
+    "regime_label": "SYNCING",
+    "regime_note": "Loading live multi-exchange BTC regime...",
+    "entropy": 0.82,
+    "gk_vol_pct": 0.0,
+    "kalman_z": 0.0
+  },
+  "tabs": {
+    "binance": {
+      "oi_series": [],
+      "oi_usd": 0,
+      "oi_btc": 0,
+      "oi_chg_24h_pct": 0.0,
+      "funding_series": [],
+      "funding_rate_pct": 0.01,
+      "funding_apr_pct": 10.95,
+      "funding_z": 0.0,
+      "mark_price": 0.0,
+      "index_price": 0.0,
+      "basis_bps": 0.0,
+      "spot_cvd_series": [],
+      "perp_cvd_series": [],
+      "liquidation_levels": {
+        "spot_price": 0.0,
+        "shorts_above": [],
+        "longs_below": []
+      },
+      "rsi_series": [],
+      "rsi_14": 50.0
+    },
+    "all": {
+      "venues_live": [],
+      "venue_breakdown": [],
+      "oi_series": [],
+      "oi_usd": 0,
+      "oi_chg_24h_pct": 0.0,
+      "funding_series": [],
+      "funding_rate_pct": 0.01,
+      "funding_apr_pct": 10.95,
+      "funding_z": 0.0,
+      "mark_iv_pct": 0.0,
+      "spot_cvd_series": [],
+      "perp_cvd_series": [],
+      "liquidation_levels": {
+        "spot_price": 0.0,
+        "shorts_above": [],
+        "longs_below": []
+      },
+      "rsi_series": [],
+      "rsi_14": 50.0
+    },
+    "coinbase": {
+      "coinbase_price": 0.0,
+      "coinbase_chg_24h_pct": 0.0,
+      "premium_usd": 0.0,
+      "premium_bps": 0.0,
+      "premium_series": [],
+      "exchange_prices": [],
+      "candles_1h": []
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.01,
+    "funding_apr_pct": 10.95,
+    "funding_z": 0.0,
+    "mark_price": 0.0,
+    "index_price": 0.0,
+    "basis_bps": 0.0,
+    "open_interest_usd": 0.0,
+    "oi_chg_24h_pct": 0.0,
+    "mark_iv_pct": 0.0,
+    "funding_series": [],
+    "oi_series": [],
+    "positioning": {
+      "quadrant": "NEUTRAL POSITIONING",
+      "note": "Syncing...",
+      "funding_z": 0.0,
+      "oi_chg_24h_pct": 0.0
+    }
+  },
+  "onchain": {
+    "block_height": 0,
+    "fast_fee_sat_vb": 0,
+    "half_hour_fee": 0,
+    "hour_fee": 0,
+    "mempool_tx_count": 0,
+    "mempool_vsize_mb": 0.0,
+    "whale_txs": []
+  },
+  "watchlist": {},
+  "candles_1h": {},
+  "btc_news": [],
+  "alt_news": []
+}
